@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Call stack
+        </title>
+    </head>
+    <body>
+        <script>
+            function first() {
+                console.log("Hey im the first function")
+                second()
+            }
+            function second() {
+                console.log("Hey im the second function")
+                
+            }
+            function third(){
+                console.log("Hey im the third function")
+                first()
+            }
+            third()
+        </script>
+    </body>
+</html>
